@@ -1,0 +1,6 @@
+{
+  "name": "MUJ Admission CRM",
+  "description": "Enterprise University Admission CRM & Lead Management System for Manipal University Jaipur with integrated optional AI Assistance layer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
